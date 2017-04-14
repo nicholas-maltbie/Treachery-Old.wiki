@@ -7,6 +7,6 @@ Used as inspiration for our game. A haunted house exploration game where every p
 A first-person horror exploration game that has players explore a haunted house always changing every playthrough. Players will find various items or have varying events take place depending on the room they find. As players explore more of the house, there's a chance that a 'haunt' will start, depending on triggers varying from the room they enter, an item they find, an event taking place, a certain amount of the house being explored, or any other unique conditions that can apply. By the time the haunt starts, depending on the trigger, either the haunt triggerer, no one, everyone, or no one will be considered the 'traitor' and turn against the other players (heroes). Oftentimes, a third party can be at play in these haunts, where the very house can turn against the players.   
 ## How to Implement
 * 
-## How much progress we've made
+## How Much Progress We've Made
 * 
 
