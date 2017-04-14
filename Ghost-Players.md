@@ -1,7 +1,7 @@
 # Ghost Players
 
 ## What Are They?
-
+There is a very high chance that a player will die in Treachery (even before the haunt begins). If this is the case, then in a multiplayer scenario ... a simple *GAME OVER* sequence would result in a very upsetting gameplay experience. There needed to be a better way to work around this. Based on a number of haunts that we have in mind, there was a possibility to allow players to -- in all essence of the meaning -- come back from the dead and still contribute to the gameplay. Hence where the mechanic of a "ghost player" comes in!
 
 ## How They Work
 If a player dies (which can happen before they haunt) they become a ghost. As a ghost, they leave their body and enter a spectate mode. They are invisible to everyone, they can fly (to an extent), they cannot pass through walls by default, they cannot open new doors, maybe have some fun effects (haunted confetti, for instance).
@@ -14,7 +14,9 @@ If a player dies (which can happen before they haunt) they become a ghost. As a 
 ## Potential Benefits for Adding the Mechanic of Ghost Players
 ### Fuller Story, More Mechanics
 * No 'total' player elimination (Death is not a 'huge' penalty to the player)
-* 
+* More in-depth and 'logical' story (makes sense)
+* Variation in game mechanics
+* Differentiates the game from other games of its type
 ## Potential Consequences for Adding the Mechanic of Ghost Players
 ### Longer and Harder Development
 * More Complexity
