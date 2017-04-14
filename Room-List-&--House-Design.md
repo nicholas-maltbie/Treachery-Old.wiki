@@ -58,7 +58,7 @@
 * Furnace Room
 * Garden Room
 * Generator
-* Hallway (contains staircase to Ground Floor; where gap in floor is)
+* Hallway (contains staircase to Ground Floor)
 * Larder
 * Operating Room
 * Vault
