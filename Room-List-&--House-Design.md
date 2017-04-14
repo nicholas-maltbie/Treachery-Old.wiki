@@ -1,5 +1,3 @@
-# House Design
-* Include development models for rooms
 # Room List _(subject to change)_
 ## Ground Floor
 * Ballroom
@@ -64,3 +62,5 @@
 * Larder
 * Operating Room
 * Vault
+# House Design
+* Include development models for rooms
