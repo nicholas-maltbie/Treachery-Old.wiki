@@ -9,5 +9,4 @@ A first-person horror exploration game that has players explore a haunted house 
 * 
 ## How much progress we've made
 * 
-## Room List/house design
-* Include development models for rooms
+
