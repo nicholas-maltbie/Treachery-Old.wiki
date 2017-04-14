@@ -1,6 +1,6 @@
 # Welcome to the Wiki page for Treachery!
 
-## Betrayal works/comparison to Treachery
+## How Betrayal works in comparison to Treachery
 ### Betrayal at House on the Hill
 Used as inspiration for our game. A haunted house exploration game where every playthrough will make a different house layout. Room tiles are chosen at random, and potential items, companions, and 'omens' (cards that foretell horrific events and have the potential of causing an event to start called the 'haunt') can be found throughout certain rooms -- along with various events that can also take place if players enter a certain room. Eventually the haunt begins, when typically one player will betray the rest of the group and begin a separate phase of the game. The 'traitor' will take the side of any monsters, ghosts, or other various enemies while the players that are left (heroes) work together to defeat the them. 
 ### Treachery
