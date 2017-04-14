@@ -8,5 +8,10 @@ A first-person horror exploration game that has players explore a haunted house 
 ## How to Implement
 * 
 ## How Much Progress We've Made
+* Started on models for objects to be found in rooms (both interactive and decorative)
+* Finished development of the model for the house design itself
+* Items List Completed
+* First Haunt Template Completed (more on the way!)
+* Rooms list Completed
+* Mechanics for 'Ghost Players' Finished (See separate page on Ghost Players)
 * 
-
