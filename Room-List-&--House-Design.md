@@ -43,7 +43,7 @@
 * Drawing Room Roof
 * Tower
 * Tower/Attic Roof
-## Basement
+## Outside
 * Abbey
 * Garden
 * Garden (outside abbey; includes graveyard)
@@ -51,7 +51,7 @@
 * Servant’s Quarters
 * Entrance Stairs to House
 * Terrace (outside ballroom)
-## Outside
+## Basement
 * Catacombs
 * Cellar
 * Dungeon/Lava Chasm
