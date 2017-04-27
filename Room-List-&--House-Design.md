@@ -30,6 +30,18 @@
     ![Lamp Image](https://github.com/nicholas-maltbie/Treachery/blob/master/models/Lamp/progress4.png?raw=true)
     
     </details>
+    
+    <details> <summary> Radiator </summary>
+
+    ![Radiator Image](https://github.com/nicholas-maltbie/Treachery/blob/master/models/Radiator/Progress4.png?raw=true)
+
+    </details>
+
+    <details> <summary> Coatstand </summary>
+    
+    ![Coatstand Image](https://github.com/nicholas-maltbie/Treachery/blob/master/models/CoatStand/progress5.jpg?raw=true)
+
+    </details>
   </details>
 * Hallway
 * Kitchen
