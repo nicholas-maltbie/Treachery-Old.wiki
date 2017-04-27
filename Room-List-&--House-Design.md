@@ -14,11 +14,15 @@
 
     Foyer Props (Click arrow to see images)
     <details> <summary> Rug </summary> 
+
     ![Rug Image in Blender](https://raw.githubusercontent.com/nicholas-maltbie/Treachery/ModelDev/models/Rug/RugFinal.png)
+    
     </details>
 
     <details> <summary> Staircase </summary>
+
     ![Staircase Image](https://raw.githubusercontent.com/nicholas-maltbie/Treachery/ModelDev/models/Staircase/Stairs3.png)
+    
     </details>
   </details>
 * Hallway
