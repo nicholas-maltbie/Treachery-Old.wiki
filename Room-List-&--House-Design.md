@@ -24,6 +24,12 @@
     ![Staircase Image](https://raw.githubusercontent.com/nicholas-maltbie/Treachery/ModelDev/models/Staircase/Stairs3.png)
     
     </details>
+    
+    <details> <summary> Lamp </summary>
+
+    ![Lamp Image](https://github.com/nicholas-maltbie/Treachery/blob/master/models/Lamp/progress4.png?raw=true)
+    
+    </details>
   </details>
 * Hallway
 * Kitchen
