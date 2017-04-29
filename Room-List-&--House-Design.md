@@ -42,6 +42,19 @@
     ![Coatstand Image](https://github.com/nicholas-maltbie/Treachery/blob/master/models/CoatStand/progress5.jpg?raw=true)
 
     </details>
+
+    <details> <summary> Square Table </summary>
+
+    ![Square Table Image](https://github.com/nicholas-maltbie/Treachery/blob/master/models/SquareTable/progress5.png?raw=true)
+
+    </details>
+
+    <details> <summary> Chandelier </summary>
+
+    ![Chandelier](https://github.com/nicholas-maltbie/Treachery/blob/master/models/Chandelier/progress3.png?raw=true) 
+
+   </details>
+
   </details>
 * Hallway
 * Kitchen
